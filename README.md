@@ -187,3 +187,4 @@ Code-level verification completed:
 - Ruby syntax checks passed for the main service/controller files.
 
 Full migration/test execution could not be completed in this container because PostgreSQL authentication is not configured for the available local roles. The app is set up to honor `PGUSER`, `PGPASSWORD`, and `PGHOST` so it can be run normally in a local environment with valid DB credentials.
+# assesment_service_app
